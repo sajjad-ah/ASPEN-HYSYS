@@ -69,6 +69,18 @@ python main.py
 ```bash
 python -m PyInstaller --onedir --windowed main.py
 ```
+## Features
+
+- ✅ Automatic HAZOP sheet detection
+- ✅ Filter by Responsible Person
+- ✅ Filter by Company
+- ✅ Filter by Status
+- ✅ HAZOP Action Card
+- ✅ Discussion Notes
+- ✅ Answer from Responsible
+- ✅ Generate HAZOP Answer
+- ✅ Explain Like HAZOP Chairman
+- ✅ Local AI Discussion (Ollama)
 
 
 
