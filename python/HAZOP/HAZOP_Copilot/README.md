@@ -1,4 +1,4 @@
-# HAZOP Copilot
+# HAZOP Chat
 
 HAZOP Copilot is a desktop application developed to support HAZOP action management, engineering reviews, close-out activities and AI-assisted discussions.
 
