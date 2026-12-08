@@ -88,10 +88,11 @@ python -m PyInstaller --onedir --windowed main.py
 - ✅ HAZOP Action Card
 - ✅ Discussion Notes
 - ✅ Answer from Responsible
+- ✅ Explain Like HAZOP Chairman
+- ✅ Summary
+
 
 ### AI Assistant
 
 - ✅ Discuss with AI (Ollama)
-- ✅ Summary
-- ✅ Explain Like HAZOP Chairman
 - ✅ Generate HAZOP Answer
