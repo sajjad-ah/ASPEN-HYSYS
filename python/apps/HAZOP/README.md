@@ -71,13 +71,27 @@ python -m PyInstaller --onedir --windowed main.py
 ```
 ## Features
 
-- ✅ Automatic HAZOP sheet detection
-- ✅ Filter by Responsible Person
-- ✅ Filter by Company
-- ✅ Filter by Status
+### Action Management
+
+- ✅ Load HAZOP Excel workbooks
+- ✅ Automatic worksheet detection
+- ✅ Automatic header detection
+
+### Filtering
+
+- ✅ Responsible Person
+- ✅ Company
+- ✅ Status
+
+### Action Review
+
 - ✅ HAZOP Action Card
 - ✅ Discussion Notes
 - ✅ Answer from Responsible
-- ✅ Generate HAZOP Answer
+
+### AI Assistant
+
+- ✅ Discuss with AI (Ollama)
+- ✅ Summary
 - ✅ Explain Like HAZOP Chairman
-- ✅ Local AI Discussion (Ollama)
+- ✅ Generate HAZOP Answer
