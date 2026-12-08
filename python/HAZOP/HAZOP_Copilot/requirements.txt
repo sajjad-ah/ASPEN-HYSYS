@@ -1,4 +1,0 @@
-pandas
-openpyxl
-PySide6
-ollama
